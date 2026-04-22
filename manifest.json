@@ -1,0 +1,42 @@
+{
+  "name": "Kalkulator Wyceny Elektrycznej PRO",
+  "short_name": "Wyceny PRO",
+  "description": "Profesjonalny kalkulator wycen instalacji elektrycznych z normami KNR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e40af",
+  "orientation": "any",
+  "categories": ["productivity", "business", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Nowa wycena",
+      "short_name": "Nowa",
+      "description": "Stwórz nową wycenę",
+      "url": "/?page=new-estimate",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Szablony",
+      "short_name": "Szablony",
+      "description": "Załaduj szablon projektu",
+      "url": "/?page=templates",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
